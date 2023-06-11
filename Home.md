@@ -11,8 +11,8 @@
 
 <div class='language-options'>
 
-* [English.](/AIS-Package/aisp/wiki/Introduction)
-* [Português.](#português)
+* [English.](/AIS-Package/aisp/wiki/Introduction#english)
+* [Português.](/AIS-Package/aisp/wiki/Introduction#português)
 
 </div>
 
