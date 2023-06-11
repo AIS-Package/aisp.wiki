@@ -11,8 +11,8 @@
 
 <div class='language-options'>
 
-* [English.](/english)
-* [Português.](/português)
+* [English.](/wiki/Introduction)
+* [Português.](#português)
 
 </div>
 
