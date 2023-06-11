@@ -20,5 +20,3 @@
 
 * [Docs.](https://ais-package.github.io/docs/intro)
 
-* [Wiki Github.](https://github.com/AIS-Package/aisp/wiki)
-
