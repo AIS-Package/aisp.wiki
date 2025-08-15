@@ -6,7 +6,6 @@
 > 2. [Installation.](#installation)
 >    1. [Dependencies](#dependencies)
 >    2. [User installation](#user-installation)
->    3. [How to import the Techniques](#how-to-import-the-techniques)
 > 3. [Examples.](#examples)
 
 ---
@@ -24,9 +23,11 @@ Artificial Immune Systems (AIS) are inspired by the vertebrate immune system, cr
 ##### Algorithms implemented:
 
 > - [x] [**Negative Selection.**](https://ais-package.github.io/docs/aisp-techniques/Negative%20Selection/)
+> - [x] **Clonal Selection Algorithms.**
+>     * [AIRS - Artificial Immune Recognition System](https://ais-package.github.io/docs/aisp-techniques/Clonal%20Selection%20Algorithms/)
 > - [ ] *Dendritic Cells.*
-> - [ ] *Clonalg.*
 > - [ ] *Immune Network Theory.*
+
 
 </section>
 
@@ -34,19 +35,19 @@ Artificial Immune Systems (AIS) are inspired by the vertebrate immune system, cr
 
 #### **Installation**
 
-The module requires installation of [python 3.8.10](https://www.python.org/downloads/) or higher.
+The module requires installation of [python 3.10](https://www.python.org/downloads/) or higher.
 
 <section id='dependencies'>
 
 ##### **Dependencies:**
 <div align = center> 
 
-
 |    Packages   |     Version   |
 |:-------------:|:-------------:|
 |    numpy      |    ≥ 1.22.4   |
 |    scipy      |    ≥ 1.8.1    |
 |    tqdm       |    ≥ 4.64.1   |
+|    numba      |    ≥ 0.59.0   |
 
 </div>
 
@@ -76,85 +77,83 @@ nsa = RNSA(N=300, r=0.05)
 </section>
 <section id='examples'>
 
+
 #### Examples:
 
 ---
 
-##### Example using the negative selection technique (**nsa**):
+---
 
-In the example present in this [notebook](https://github.com/AIS-Package/aisp/blob/main/examples/RNSA/example_with_randomly_generated_dataset-en.ipynb), **500** random samples were generated, arranged in two groups, one for each class.
+Explore the example notebooks available in the [AIS-Package/aisp repository](https://github.com/AIS-Package/aisp/tree/main/examples).
+These notebooks demonstrate how to utilize the package's functionalities in various scenarios, including applications of the RNSA,
+BNSA and AIRS algorithms on datasets such as Iris, Geyser, and Mushrooms.
 
-Below are some examples that use a database for classification with the [Jupyter notebook](https://jupyter.org/) tool.
+You can run the notebooks directly in your browser without any local installation using Binder:
 
+[![Launch on Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AIS-Package/aisp/HEAD?labpath=%2Fexamples)
 
-##### **Negative Selection:**
-
-+ **RNSA** Application of negative selection techniques for classification using the Iris family flower database and Old Faithful Geyser:
-    + [iris_dataBase_example](https://github.com/AIS-Package/aisp/blob/main/examples/RNSA/iris_dataBase_example_en.ipynb)
-    + [geyser_dataBase_example](https://github.com/AIS-Package/aisp/blob/main/examples/RNSA/geyser_dataBase_example_en.ipynb)
-+ **BNSA** 
-    + [mushrooms_dataBase_example](https://github.com/AIS-Package/aisp/blob/main/examples/BNSA/mushrooms_dataBase_example_en.ipynb)
-
+> 💡 **Tip**: Binder may take a few minutes to load the environment, especially on the first launch.
 ---
 
 
 ## Português
 
 </div>
+## Sumário:
 
-#### Sumário:
-
-> 1. [Introdução.](#introdução)
-> 2. [Instalação.](#instalação)
+>1. [Introdução.](#introdução)
+>2. [Instalação.](#instalação)
 >    1. [Dependências](#dependências)
 >    2. [Instalação do usuário](#instalação-do-usuário)
->    3. [Como importar as Tecnicas](#como-importar-as-tecnicas)
-> 3. [Exemplos.](#exemplos)
+>3. [Exemplos.](#exemplos)
 
 ---
+
 <section id='introdução'>
 
-#### Introdução
+## Introdução
 
 O **AISP** é um pacote python que implementa as técnicas dos sistemas imunológicos artificiais, distribuído sob a licença GNU Lesser General Public License v3.0 (LGPLv3).
 
-O pacote teve início no ano de **2022** como um pacote de pesquisa no instituto federal do norte de minas gerais - campus salinas (**IFNMG - Salinas**).
+O pacote foi iniciado no ano de 2022, como parte de um projeto de pesquisa desenvolvido no Instituto Federal do Norte de Minas Gerais – Campus Salinas (IFNMG – Salinas).
 
 Os sistemas imunológicos artificiais (SIA) inspiram-se no sistema imunológico dos vertebrados, criando metáforas que aplicam a capacidade de reconhecer e catalogar os patógenos, entre outras características desse sistema.
 
-##### Algoritmos implementados:
+### Algoritmos implementados:
 
 > - [x] [**Seleção Negativa.**](https://ais-package.github.io/docs/aisp-techniques/Negative%20Selection/)
+> - [x] *Algoritmos de Seleção Clonal.*
+>     * [AIRS - Artificial Immune Recognition System](https://ais-package.github.io/docs/aisp-techniques/Clonal%20Selection%20Algorithms/)
 > - [ ] *Células Dendríticas.*
-> - [ ] *Clonalg.*
 > - [ ] *Teoria da Rede Imune.*
 
 </section>
 
 <section id='introdução'>
 
-#### **Instalação**
+## **Instalação**
 
 
-O módulo requer a instalação do [python 3.8.10](https://www.python.org/downloads/) ou superior.
+O módulo requer a instalação do [python 3.10](https://www.python.org/downloads/) ou superior.
 
 <section id='dependências'>
 
-##### **Dependências:**
+### **Dependências:**
 <div align = center> 
 
-|    Pacotes    |     Versão    |
+|    Pacotes    |    Versão     |
 |:-------------:|:-------------:|
-|    numpy      |    ≥ 1.22.4   |
-|    scipy      |    ≥ 1.8.1    |
-|    tqdm       |    ≥ 4.64.1   |
+|     numpy     |   ≥ 1.22.4    |
+|     scipy     |    ≥ 1.8.1    |
+|     tqdm      |   ≥ 4.64.1    |
+|     numba     |   ≥ 0.59.0    |
 
 </div>
 </section>
 
 <section id='instalação-do-usuário'>
 
-##### **Instalação do usuário**
+### **Instalação do usuário**
 
 A maneira mais simples de instalação do AISP é utilizando o ``pip``:
 
@@ -164,38 +163,21 @@ pip install aisp
 
 </section>
 
-<section id='como-importar-as-tecnicas'>
-
-##### **Como importar as Tecnicas**
-
-``` Python
-from aisp.NSA import RNSA
-
-nsa = RNSA(N=300, r=0.05)
-```
-
-</section>
 </section>
 <section id='exemplos'>
 
-#### Exemplos:
+## Exemplos:
 
 ---
 
-##### Exemplo utilizando a técnica de seleção negativa (**nsa**):
+Explore os notebooks de exemplo disponíveis no repositório [AIS-Package/aisp](https://github.com/AIS-Package/aisp/tree/main/examples).
+Esses notebooks demonstram como utilizar as funcionalidades do pacote em diferentes cenários, incluindo aplicações com os algoritmos
+RNSA, BNSA e AIRS em conjuntos de dados como Iris, Geyser e Cogumelos.
 
-No exemplo presente nesse [notebook](https://github.com/AIS-Package/aisp/blob/main/examples/RNSA/example_with_randomly_generated_dataset-pt.ipynb), gerando **500** amostras aleatórias dispostas em dois grupos um para cada classe.
+Você pode executar os notebooks diretamente no seu navegador, sem necessidade de instalação local, utilizando o Binder:
 
-A seguir alguns exemplos que utiliza-se de base de dados para classificação com a ferramenta [Jupyter notebook](https://jupyter.org/).
+[![Executar no Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AIS-Package/aisp/HEAD?labpath=%2Fexamples)
 
-#### **Seleção Negativa:**
-
-+ **RNSA** Aplicação das tecnica de seleção negativa para classificação utilizando a base de dados de flores da família Iris e Old Faithful Geyser:
-    + [iris_dataBase_example](https://github.com/AIS-Package/aisp/blob/main/examples/RNSA/iris_dataBase_example_pt-br.ipynb)
-    + [geyser_dataBase_example](https://github.com/AIS-Package/aisp/blob/main/examples/RNSA/geyser_dataBase_example_pt-br.ipynb)
-
-+ **BNSA** 
-    + [mushrooms_dataBase_example](https://github.com/AIS-Package/aisp/blob/main/examples/BNSA/mushrooms_dataBase_example_en.ipynb)
-
+> 💡 **Dica**: O Binder pode levar alguns minutos para carregar o ambiente, especialmente na primeira vez.
 
 ---
