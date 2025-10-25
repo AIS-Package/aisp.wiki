@@ -20,13 +20,16 @@ The package started in **2022** as a research package at the Federal Institute o
 
 Artificial Immune Systems (AIS) are inspired by the vertebrate immune system, creating metaphors that apply the ability to detect and catalog pathogens, among other features of this system.
 
+
 ##### Algorithms implemented:
 
-> - [x] [**Negative Selection.**](https://ais-package.github.io/docs/aisp-techniques/Negative%20Selection/)
-> - [x] **Clonal Selection Algorithms.**
->     * [AIRS - Artificial Immune Recognition System](https://ais-package.github.io/docs/aisp-techniques/Clonal%20Selection%20Algorithms/)
-> - [ ] *Dendritic Cells.*
-> - [ ] *Immune Network Theory.*
+> - [x] [**Negative Selection.**](https://ais-package.github.io/docs/aisp-techniques/negative-selection/)
+> - [x] [**Clonal Selection Algorithms.**](https://ais-package.github.io/docs/aisp-techniques/clonal-selection-algorithms/)
+>     * [AIRS - Artificial Immune Recognition System](https://ais-package.github.io/docs/aisp-techniques/clonal-selection-algorithms/airs/)
+>     * [CLONALG - Clonal Selection Algorithm](https://ais-package.github.io/docs/aisp-techniques/clonal-selection-algorithms/clonalg)
+> - [ ] *Danger Theory.*
+> - [x] [*Immune Network Theory.*](https://ais-package.github.io/docs/aisp-techniques/immune-network-theory/)
+>   - [AiNet - Artificial Immune Network para Clustering and Compression](https://ais-package.github.io/docs/aisp-techniques/immune-network-theory/ainet)
 
 
 </section>
@@ -121,11 +124,14 @@ Os sistemas imunológicos artificiais (SIA) inspiram-se no sistema imunológico 
 
 ### Algoritmos implementados:
 
-> - [x] [**Seleção Negativa.**](https://ais-package.github.io/docs/aisp-techniques/Negative%20Selection/)
-> - [x] *Algoritmos de Seleção Clonal.*
->     * [AIRS - Artificial Immune Recognition System](https://ais-package.github.io/docs/aisp-techniques/Clonal%20Selection%20Algorithms/)
-> - [ ] *Células Dendríticas.*
-> - [ ] *Teoria da Rede Imune.*
+> - [x] [**Seleção Negativa.**](https://ais-package.github.io/pt-br/docs/aisp-techniques/negative-selection/)
+> - [x] [**Clonal Selection Algorithms.**](https://ais-package.github.io/pt-br/docs/aisp-techniques/clonal-selection-algorithms/)
+>     * [AIRS - Artificial Immune Recognition System](https://ais-package.github.io/pt-br/docs/aisp-techniques/clonal-selection-algorithms/airs/)
+>     * [CLONALG - Clonal Selection Algorithm](https://ais-package.github.io/pt-br/docs/aisp-techniques/clonal-selection-algorithms/clonalg)
+> - [ ] *Teoria do Perigo.*
+> - [x] [**Immune Network Theory.**](https://ais-package.github.io/pt-br/docs/aisp-techniques/immune-network-theory/)
+>   - [AiNet - Artificial Immune Network para Clustering and Compression](https://ais-package.github.io/pt-br/docs/aisp-techniques/immune-network-theory/ainet)
+
 
 </section>
 
